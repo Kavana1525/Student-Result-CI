@@ -1,4 +1,4 @@
-
+# Student Result Management System
 def calculate_result(marks):
     if len(marks) != 3:
         raise ValueError("Exactly 3 subjects are required")
